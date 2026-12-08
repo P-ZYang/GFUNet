@@ -1,4 +1,4 @@
-# Pulse-Coupled-Filtering-for-Infrared-Small-Target-Detection
+# Graph-Frequency Coupled Feature Refinement for Infrared Small Target Detection
 ---
 Yang Zhang, Meibin Qi, Liangliang Zhu, Kunyuan Li, Shuo Zhuang*
 
